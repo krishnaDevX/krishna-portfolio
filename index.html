@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+
+<!----------------Navbar------------------->
+<header>
+
+    <div class="logo">Portfolio<span>.</span></div>
+
+    <!-- menu Button -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation"
+    aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <a href="#" class="hire-btn open-hire">Hire Me</a>
+</header>
+
+
+
+
+
+
+
+
+
+<!---------------------HOME---------------------->
+<section id="home" class="home">
+
+    <div class="left">
+
+        <h3>Hello, I'm</h3>
+        <h1>Krishna <span>Kumar</span></h1>
+        <h2>Web Developer | Frontend Developer</h2>
+        
+        <p>
+            I build responsive, user-friendly websites and web applications.
+            I love turning ideas into real-world digital solutions using 
+            modern web technologies.
+        </p>
+        
+       <div class="buttons">
+            <a href="#" class="hire-btn open-hire"><i class="fa-solid fa-briefcase"></i>Hire Me</a>
+            <a href="https://res.cloudinary.com/zp618amu/image/upload/v1798290811/Resume.jpg" class="btn cv"><i class="fa-solid fa-download"></i>Download Resume</a>
+            <a href="#projects" class="btn"><i class="fa-solid fa-play play-icon"></i>View Projects</a>
+       </div>
+
+       <div class="social">
+            <a href="https://github.com/krishnaDevX" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/krishna-kumar-a425b43ba" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+     <!---- <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>  -->
+       </div>
+
+    </div>
+
+    <div class="right">
+        <div class="image">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798610760/WhatsApp_Image_2026-12-30_at_11.35.09_AM.jpg">
+        </div>
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!--------------HIRE ME--------------------->
+<div class="hire-modal" id="hireModal">
+
+    <div class="hire-form">
+
+        <button class="close-form" id="closeForm">&times;</button>
+        <h2>Hire <span>Me</span></h2>
+        <p>Let's work together on your next project!</p>
+
+        <form id="hireForm">
+
+            <input type="text" name="user_name" placeholder="Your Full Name" required>
+            <input type="email" name="user_email" placeholder="Your Email Address" required>
+            <input type="text" name="company_name" placeholder="Company Name">
+
+            <select name="project_type" required>
+                <option value="">Select Project Type</option>
+                <option>Website Development</option>
+                <option>Frontend Development</option>
+                <option>Responsive Web Design</option>
+                <option>Freelance Project</option>
+                <option>Job Opportunity</option>
+            </select>
+
+            <select name="budget">
+                <option value="">Select Your Budget</option>
+                <option>Below ₹5,000</option>
+                <option>₹5,000 - ₹10,000</option>
+                <option>₹10,000 - ₹25,000</option>
+                <option>Above ₹25,000</option>
+            </select>
+
+            <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+
+            <button type="submit" id="hireSubmit">Send Hiring Request</button>
+
+        </form>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<!----------- ABOUT ME ------------->
+<section class="about" id="about">
+
+    <div class="about-main">
+
+        <!-- LEFT IMAGE -->
+        <div class="image1">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798611749/WhatsApp_Image_2026-12-30_at_11.46.45_AM.jpg" alt="krishna kumar">
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="about-content">
+
+            <h1>About <span>Me</span></h1>
+            <div class="line"></div>
+            <p>
+                Hello! I'm <span class="name">Krishna Kumar</span>,
+                a passionate Web Developer and Programmer with a strong
+                interest in building modern, responsive, and user-friendly
+                web applications.
+            </p>
+            <p>
+                I am currently pursuing a Bachelor of Computer Applications
+                (BCA) at Vestor College of Management. I have a keen interest
+                in frontend development and continuously work on improving
+                my technical skills.
+            </p>
+            <p>
+                I enjoy solving complex problems, exploring new technologies,
+                and transforming creative ideas into practical digital
+                solutions. I am dedicated to continuous learning and
+                developing projects that deliver meaningful user experiences.
+            </p>
+            <p>
+                My career goal is to become a skilled Full Stack Developer
+                and contribute to innovative real-world projects.
+            </p>
+
+            <!-- INFORMATION CARDS -->
+            <div class="info-box">
+
+                <div class="card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <h3>Education</h3>
+                        <p>BCA (Bachelor of Computer Application)</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <div>
+                        <h3>Experience</h3>
+                        <p>Fresher</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-building-columns"></i>
+                    <div>
+                        <h3>College</h3>
+                        <p>Vestor College of Management, Patna</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Patna, Bihar, India</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- BOTTOM CONTENT -->
+    <div class="about-extra">
+
+        <div class="extra-card">
+            <i class="fa-solid fa-bullseye extra-icon"></i>
+            <div>
+                <h3>Career <span>Objective</span></h3>
+                <p>
+                    To start my career as a Web Developer, build real-world
+                    projects, and continuously improve my skills in modern
+                    web technologies.
+                </p>
+            </div>
+        </div>
+
+        <div class="extra-card">
+            <i class="fa-regular fa-star extra-icon"></i>
+            <div>
+                <h3>My <span>Strengths</span></h3>
+                <div class="strength-list">
+
+                    <span>
+                        <i class="fa-solid fa-check"></i>
+                        Problem Solving
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-check"></i>
+                        Quick Learner
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-check"></i>
+                        Team Collaboration
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-check"></i>
+                        Consistency
+                    </span>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+<!----------Skills---------->
+<section class="skills" id="skills">
+    <h1 class="heading">My <span>Skills</span></h1>
+
+    <div class="skill-container">
+
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798617884/images.png">
+            <h3>HTML</h3>
+            <p>95%</p>
+            <div class="bar">
+                <div class="progress html"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798618164/css.png">
+            <h3>CSS</h3>
+            <p>85%</p>
+            <div class="bar">
+                <div class="progress css"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798616549/images_2.png">
+            <h3>JavaScript</h3>
+            <p>65%</p>
+            <div class="bar">
+                <div class="progress js"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798616280/download.png">
+            <h3>Git / GitHub</h3>
+            <p>65%</p>
+            <div class="bar">
+                <div class="progress GitHub"></div>
+            </div>
+        </div>
+        
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798616371/download_1.png">
+            <h3>React</h3>
+            <p>0%</p>
+            <div class="bar">
+                <div class="progress React"></div>
+            </div>
+        </div>
+
+        
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798617087/images_3.png">
+            <h3>SQL</h3>
+            <p>20%</p>
+            <div class="bar">
+                 <div class="progress sql"></div>
+           </div>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798617348/images_4.png">
+            <h3>Python</h3>
+            <p>50%</p>
+            <div class="bar">
+                <div class="progress python"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798617362/images_5.png">
+            <h3>C Language</h3>
+            <p>60%</p>
+            <div class="bar"> 
+                <div class="progress c"></div>
+            </div>
+        </div>
+
+        
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798617661/images_6.png">
+            <h3>C++</h3>
+            <p>40%</p>
+            <div class="bar">
+                <div class="progress cp"></div>
+           </div>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798617994/images_1.png">
+            <h3>Java</h3>
+            <p>45%</p>
+            <div class="bar">
+                <div class="progress java"></div>
+           </div>
+        </div>
+
+    </div> 
+</section>
+
+
+
+
+
+
+
+
+
+<!---------- PROJECTS ---------->
+<section class="projects" id="projects">
+
+    <div class="heading1">
+        <h1>My <span>Projects</span></h1>
+    </div>
+
+    <div class="project-container">
+        
+        <!-- Project 1 -->
+        <div class="project-card">
+
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798621241/Screenshot_2026-12-30_143013.png">
+
+            <div class="project-content">
+
+                <h2>Student Registration Form</h2>
+                <p><b>Problem:</b>Collect and manage student details online.</p>
+                <p><b>Solution:</b>A responsive student registration form with proper validation, allowing students to register online easily.</p>
+
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://persoanl-portfolio-website334.netlify.app"target="_blank" class="btn2">Live Demo ↗</a>
+                    <a href="#" target="_blank" class="github-btn">GitHub</a>
+                </div>
+
+            </div>
+            
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+
+            <img src="https://res.cloudinary.com/zp618amu/image/upload/v1798618930/Screenshot_2026-12-30_135047.png" alt="Personal Portfolio">
+
+            <div class="project-content">
+
+                <h2>Personal Portfolio Website</h2>
+                <p><b>Problem:</b> Showcase my skills, projects and profile online.</p>
+                <p><b>Solution:</b> A modern, responsive portfolio website.</p>
+
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://persoanl-portfolio-website334.netlify.app" target="_blank" class="btn2">Live Demo ↗</a>
+                    <a href="#" target="_blank" class="github-btn">GitHub</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Project 3 -->
+        <div class="project-card">
+
+            <img src="health.png" alt="Healthcare Connect">
+
+            <div class="project-content">
+                <h2>Healthcare Connect</h2>
+                <p><b>Problem:</b> People face difficulty finding nearby healthcare services.</p>
+                <p><b>Solution:</b> A web app to explore hospitals, doctors and services.</p>
+
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://healthcare-connect334.netlify.app"
+                       target="_blank" class="btn2">Live Demo ↗</a>
+
+                    <a href="#" target="_blank" class="github-btn">GitHub</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Project 4 -->
+
+        <div class="project-card">
+
+            <img src="singup.png" alt="Rock Paper Scissors Game">
+
+            <div class="project-content">
+
+                <h2>Rock-Paper-Scissors Game</h2>
+                <p><b>Problem:</b> Create an interactive game for entertainment.</p>
+                <p><b>Solution:</b> A browser-based game using JavaScript logic.</p>
+
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://rock-paper-scissors-game-eight-psi.vercel.app"
+                       target="_blank" class="btn2">Live Demo ↗</a>
+
+                    <a href="#" target="_blank" class="github-btn">GitHub</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<!---------------CONTACT SECTION---------------------->
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <h2>Contact <span>Us</span></h2>
+        <p>Have a question or want to work together? Feel free to reach out!</p>
+        <div class="head-line"></div>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+
+            <h3><i class="fas fa-paper-plane"></i>Get In Touch</h3>
+            <p class="info-text">Let's connect and discuss your ideas.</p>
+
+            <!-- PHONE -->
+            <div class="info-item">
+
+                <div class="info-icon phone"><i class="fas fa-phone"></i></div>
+                <div>
+                    <h4>Phone</h4>
+                    <a href="tel:+919835226836">+91 9835226836</a>
+                    <small>Mon - Sat, 9AM - 9PM</small>
+                    <a class="whatsapp-link" href="https://wa.me/919835226836" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                </div>
+
+            </div>
+
+            <!-- EMAIL -->
+            <div class="info-item">
+
+                <div class="info-icon email"><i class="fas fa-envelope"></i></div>
+                <div>
+                    <h4>Email</h4>
+                    <a href="mailto:krishnaweb9835@gmail.com">krishnaweb9835@gmail.com</a>
+                    <small>I'll reply as soon as possible</small>
+                </div>
+
+            </div>
+
+            <!-- LOCATION -->
+            <div class="info-item">
+
+                <div class="info-icon location"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                    <h4>Location</h4>
+                    <a href="https://maps.app.goo.gl/vdxaSE7rmnhesDg19" target="_blank">
+                        Zero Mile, Near Krishna Niketan,
+                        Patna, Bihar 800007
+                    </a>
+                    <small><i class="fas fa-location-dot"></i>View on Google Maps</small>
+                </div>
+
+            </div>
+
+            <!-- LINKEDIN -->
+            <div class="info-item">
+
+                <div class="info-icon linkedin"><i class="fab fa-linkedin-in"></i></div>
+                <div>
+                    <h4>LinkedIn</h4>
+                    <a href="https://www.linkedin.com/in/krishna-kumar-a425b43ba" target="_blank"> linkedin.com/in/krishna-kumar</a>
+                </div>
+
+            </div>
+
+            <!-- GITHUB -->
+            <div class="info-item">
+
+                <div class="info-icon github"><i class="fab fa-github"></i></div>
+                <div>
+                    <h4>GitHub</h4>
+                    <a href="https://github.com/krishnaDevX" target="_blank">github.com/krishnaDev</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE FORM -->
+        <div class="contact-form">
+
+            <h3><i class="fas fa-comment-dots"></i>Send a Message</h3>
+            <p class="info-text">Fill out the form below and I'll get back to you soon.</p>
+
+            <form id="contactForm">
+
+                <div class="form-row">
+
+                    <div class="input-group">
+                        <label>Your Name <span>*</span></label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Your Email <span>*</span></label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+                    <label>Subject <span>*</span></label>
+                    <select id="subject" required>
+                        <option value="">Select a subject</option>
+                        <option>Website Development</option>
+                        <option>Portfolio Design</option>
+                        <option>Project Collaboration</option>
+                        <option>Freelancing</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+
+                <div class="input-group">
+                    <label>Your Message <span>*</span></label>
+                    <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="send-btn"><i class="fas fa-paper-plane"></i>Send Message</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-- BOTTOM FEATURES -->
+    <div class="contact-features">
+
+        <div class="feature-item">
+            <i class="fas fa-bolt"></i>
+            <div>
+                <h4>Quick Response</h4>
+                <p>Within 24 Hours</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-handshake"></i>
+            <div>
+                <h4>Collaborate</h4>
+                <p>On Exciting Projects</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-heart"></i>
+            <div>
+                <h4>Support</h4>
+                <p>Always Here</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-star"></i>
+            <div>
+                <h4>Let's Grow Together</h4>
+                <p>Build Something Amazing</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!---whatsapp icon----->
+<a href="https://wa.me/919835226836" class="whatsapp-float"  target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+
+<!---scroll icon------>
+<button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+<!--------footer---------->
+<footer class="simple-footer">
+    <p> © 2026 <span>Krishna Kumar</span>. All Rights Reserved.</p>
+    <p> Designed & Developed with ❤️ by Krishna Kumar</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
